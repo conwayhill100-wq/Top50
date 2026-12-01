@@ -8870,6 +8870,15 @@
    },
    {
     "rank": 32,
+    "mark": "18.38",
+    "wind": "",
+    "athlete": "Liv SANDS",
+    "nat": "CAN",
+    "venue": "Track and Field Centre Indoor Track, Toronto (CAN) (i)",
+    "date": "28 NOV 2026"
+   },
+   {
+    "rank": 33,
     "mark": "18.36",
     "wind": "",
     "athlete": "Ana Caroline SILVA",
@@ -8878,7 +8887,7 @@
     "date": "19 APR 2026"
    },
    {
-    "rank": 33,
+    "rank": 34,
     "mark": "18.30",
     "wind": "",
     "athlete": "Ashley ERASMUS",
@@ -8887,7 +8896,7 @@
     "date": "28 MAY 2026"
    },
    {
-    "rank": 34,
+    "rank": 35,
     "mark": "18.29",
     "wind": "",
     "athlete": "Emilia KANGAS",
@@ -8896,7 +8905,7 @@
     "date": "31 MAY 2026"
    },
    {
-    "rank": 35,
+    "rank": 36,
     "mark": "18.26",
     "wind": "",
     "athlete": "Erika BEISTLE",
@@ -8905,7 +8914,7 @@
     "date": "13 FEB 2026"
    },
    {
-    "rank": 36,
+    "rank": 37,
     "mark": "18.18",
     "wind": "",
     "athlete": "Jayden ULRICH",
@@ -8914,7 +8923,7 @@
     "date": "14 FEB 2026"
    },
    {
-    "rank": 37,
+    "rank": 38,
     "mark": "18.14",
     "wind": "",
     "athlete": "Abby MOORE",
@@ -8923,7 +8932,7 @@
     "date": "11 APR 2026"
    },
    {
-    "rank": 38,
+    "rank": 39,
     "mark": "18.13",
     "wind": "",
     "athlete": "Alida VAN DAALEN",
@@ -8932,7 +8941,7 @@
     "date": "26 FEB 2026"
    },
    {
-    "rank": 39,
+    "rank": 40,
     "mark": "18.13",
     "wind": "",
     "athlete": "Julia RITTER",
@@ -8941,7 +8950,7 @@
     "date": "27 FEB 2026"
    },
    {
-    "rank": 40,
+    "rank": 41,
     "mark": "18.07",
     "wind": "",
     "athlete": "Alyona GORDEYEVA",
@@ -8950,7 +8959,7 @@
     "date": "18 FEB 2026"
    },
    {
-    "rank": 41,
+    "rank": 42,
     "mark": "18.07",
     "wind": "",
     "athlete": "Kelsie MURREL-ROSS",
@@ -8959,7 +8968,7 @@
     "date": "17 APR 2026"
    },
    {
-    "rank": 42,
+    "rank": 43,
     "mark": "18.02",
     "wind": "",
     "athlete": "Ivana Xennia GALLARDO",
@@ -8968,7 +8977,7 @@
     "date": "28 FEB 2026"
    },
    {
-    "rank": 43,
+    "rank": 44,
     "mark": "18.00",
     "wind": "",
     "athlete": "Anthonett NABWE",
@@ -8977,7 +8986,7 @@
     "date": "16 MAY 2026"
    },
    {
-    "rank": 44,
+    "rank": 45,
     "mark": "18.00",
     "wind": "",
     "athlete": "Yue SUN",
@@ -8986,7 +8995,7 @@
     "date": "16 SEP 2026"
    },
    {
-    "rank": 45,
+    "rank": 46,
     "mark": "17.94",
     "wind": "",
     "athlete": "Yue JIANG",
@@ -8995,7 +9004,7 @@
     "date": "19 JUL 2026"
    },
    {
-    "rank": 46,
+    "rank": 47,
     "mark": "17.90",
     "wind": "",
     "athlete": "Belsy Jenniffer QUI\u00d1ONEZ",
@@ -9004,7 +9013,7 @@
     "date": "06 AUG 2026"
    },
    {
-    "rank": 47,
+    "rank": 48,
     "mark": "17.88",
     "wind": "",
     "athlete": "Gracelyn LEISETH",
@@ -9013,7 +9022,7 @@
     "date": "15 MAY 2026"
    },
    {
-    "rank": 48,
+    "rank": 49,
     "mark": "17.86",
     "wind": "",
     "athlete": "Yue MA",
@@ -9022,22 +9031,13 @@
     "date": "14 AUG 2026"
    },
    {
-    "rank": 49,
+    "rank": 50,
     "mark": "17.80",
     "wind": "",
     "athlete": "Mar\u00eda Bel\u00e9n TOIMIL",
     "nat": "ESP",
     "venue": "Sportovn\u00ed Hala, Nehvizdy (CZE) (i)",
     "date": "25 FEB 2026"
-   },
-   {
-    "rank": 50,
-    "mark": "17.79",
-    "wind": "",
-    "athlete": "Alena TRUS",
-    "nat": "BLR",
-    "venue": "Olimpiyets Arena, Mogilyov (BLR) (i)",
-    "date": "21 FEB 2026"
    }
   ],
   "men|Discus Throw": [
@@ -17323,5 +17323,5 @@
    ]
   }
  ],
- "updated": "2026-11-30 08:39 UTC"
+ "updated": "2026-12-01 09:31 UTC"
 }
