@@ -1728,6 +1728,15 @@
    },
    {
     "rank": 42,
+    "mark": "22.53",
+    "wind": "+1.7",
+    "athlete": "Charlotte EHIOGHAE",
+    "nat": "AUS",
+    "venue": "WA Athletics Stadium, Perth (AUS)",
+    "date": "04 DEC 2026"
+   },
+   {
+    "rank": 43,
     "mark": "22.55",
     "wind": "+1.8",
     "athlete": "Sydney SUTTON",
@@ -1736,7 +1745,7 @@
     "date": "01 MAY 2026"
    },
    {
-    "rank": 43,
+    "rank": 44,
     "mark": "22.55",
     "wind": "+1.4",
     "athlete": "RaNayla MOTEN",
@@ -1745,7 +1754,7 @@
     "date": "15 MAY 2026"
    },
    {
-    "rank": 44,
+    "rank": 45,
     "mark": "22.55",
     "wind": "+0.2",
     "athlete": "Kya EPPS",
@@ -1754,7 +1763,7 @@
     "date": "30 MAY 2026"
    },
    {
-    "rank": 45,
+    "rank": 46,
     "mark": "22.55",
     "wind": "0.0",
     "athlete": "Sada WILLIAMS",
@@ -1763,7 +1772,7 @@
     "date": "14 JUL 2026"
    },
    {
-    "rank": 46,
+    "rank": 47,
     "mark": "22.55",
     "wind": "+1.6",
     "athlete": "Henriette J\u00c6GER",
@@ -1772,7 +1781,7 @@
     "date": "25 JUL 2026"
    },
    {
-    "rank": 47,
+    "rank": 48,
     "mark": "22.56",
     "wind": "+1.5",
     "athlete": "Ella ONOJUVWEVWO",
@@ -1781,7 +1790,7 @@
     "date": "25 APR 2026"
    },
    {
-    "rank": 48,
+    "rank": 49,
     "mark": "22.57",
     "wind": "-0.5",
     "athlete": "Jassani CARTER",
@@ -1790,22 +1799,13 @@
     "date": "28 MAY 2026"
    },
    {
-    "rank": 49,
+    "rank": 50,
     "mark": "22.57",
     "wind": "+1.3",
     "athlete": "Anya JACKSON",
     "nat": "USA",
     "venue": "John McDonnell Field, Fayetteville, AR (USA)",
     "date": "30 MAY 2026"
-   },
-   {
-    "rank": 50,
-    "mark": "22.57",
-    "wind": "+1.9",
-    "athlete": "Kristal AMA-AWUAH",
-    "nat": "GBR",
-    "venue": "London Marathon Community Track, London (GBR)",
-    "date": "12 JUL 2026"
    }
   ],
   "men|400m": [
@@ -17323,5 +17323,5 @@
    ]
   }
  ],
- "updated": "2026-12-04 08:30 UTC"
+ "updated": "2026-12-05 08:17 UTC"
 }
